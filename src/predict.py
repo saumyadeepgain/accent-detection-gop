@@ -53,7 +53,12 @@ def read_transcripts(path: str) -> dict[str, str]:
             if "\t" not in line:
                 raise ValueError(f"{path}:{line_no}: expected 'file<TAB>transcript'")
             name, text = line.rstrip("\n").split("\t", 1)
-            out[os.path.normpath(name.strip())] = text.strip()
+            if not name.strip() or not text.strip():
+                raise ValueError(f"{path}:{line_no}: file and transcript must both be present")
+            key = os.path.normpath(name.strip())
+            if key in out:
+                raise ValueError(f"{path}:{line_no}: duplicate transcript key {key!r}")
+            out[key] = text.strip()
     return out
 
 

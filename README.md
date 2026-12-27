@@ -1,38 +1,27 @@
-# Hearing Where Someone Comes From
-
-**Indian-English accent detection and phone-level pronunciation scoring (GOP)**
+# Indian English accent classification and pronunciation scoring
 
 [![CI](https://github.com/saumyadeepgain/accent-detection-gop/actions/workflows/ci.yml/badge.svg)](https://github.com/saumyadeepgain/accent-detection-gop/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
 
-Give it a recording (and, optionally, what the speaker was reading) and it returns:
+Two independent analyses share one audio input. The accent model estimates a score for each of seven dataset labels. Given a transcript, the pronunciation model aligns sounds to the recording and marks intervals worth replaying.
 
-1. **Accent:** the speaker's likely first language (Tamil, Telugu, Hindi, Kannada, Malayalam, Marathi, Bengali). It comes with temperature-calibrated probabilities, and for long recordings a check on whether the sections of the recording agree (`consistent` / `contested`).
-2. **Pronunciation:** an overall score (0–100) plus a score for every word and every phone, with timestamps. Phones below a threshold are flagged, along with what they sounded like (`/w/ heard as /v/`).
+[Run the CPU demo](#quick-start) · [Sample report](docs/sample_report.json) · [Engineering checks](#measured-engineering-checks) · [Evaluation](#evaluation)
 
-The accent model is a WavLM encoder with masked attentive statistics pooling. Pronunciation is scored with **Goodness of Pronunciation (GOP)**: posteriors from a wav2vec2 phoneme recogniser are aligned to the transcript by CTC forced alignment. The test suite runs on CPU with synthetic audio and needs no downloads.
+## Read a prediction
 
-> [!IMPORTANT]
-> This repository started as a narrative notebook whose figures were all simulated. `docs/AUDIT.md` documents that, and every other silent bug class the refactor fixes. The notebook is kept in `notebooks/` as an illustration and carries a disclaimer. The results tables below contain **only measured numbers**, and accuracy cells stay empty until a real training run fills them.
+The [synthetic example](docs/sample_report.json) uses “Hello world” to demonstrate a single substitution.
 
----
+| Output | Example | How to read it |
+| --- | --- | --- |
+| Overall pronunciation | 83.0 / 100 | A summary of the model’s phone scores |
+| Replay interval | 0.64–0.68 seconds | The start of “world” |
+| Expected phone | /w/ scored 0.31 | Below the 0.50 review threshold |
+| Alternative | /v/ | A candidate sound for comparison |
 
-## Contents
+The accent classifier uses WavLM with masked pooling. Goodness of Pronunciation (GOP) scoring uses a separate phoneme recognizer and CTC forced alignment. The two outputs answer different questions. Accent labels cannot establish a speaker’s origin, first language or proficiency.
 
-- [Pipeline](#pipeline)
-- [Quick start](#quick-start)
-- [Dataset setup (speaker-disjoint)](#dataset-setup-speaker-disjoint)
-- [Training](#training)
-- [Evaluation](#evaluation)
-- [Inference CLI](#inference-cli)
-- [Results](#results)
-- [Design decisions](#design-decisions)
-- [Testing and CI](#testing-and-ci)
-- [Project structure](#project-structure)
-- [Background: what makes an accent](#background-what-makes-an-accent)
-- [Limitations and next steps](#limitations-and-next-steps)
-- [References](#references)
+**Evidence available.** The CPU demo uses synthetic tones. The [timing report](docs/benchmark.json) and [audit](docs/AUDIT.md) describe engineering checks. Real-speech accuracy and agreement with human ratings still need evaluation. The older notebook illustrates the workflow with simulated figures.
 
 ## Pipeline
 
@@ -215,7 +204,7 @@ make predict AUDIO=clip.mp3 TEXT="Please call Stella" CKPT=runs/default/best.pt
 ```
 
 - `--audio` takes files and/or folders (`-r` recurses).
-- `--text-file` is a TSV of `file<TAB>transcript`.
+- `--text-file` takes a TSV of `file<TAB>transcript`. Use one nonempty transcript per key. Duplicate paths stop the run and identify the line to fix.
 - `--output -` prints the JSON to stdout and sends the readable report to stderr.
 - Either part can be left out: without a checkpoint only pronunciation is scored, without a transcript only the accent.
 - The phoneme model defaults to `facebook/wav2vec2-xlsr-53-espeak-cv-ft`; override it with `--phoneme_model`.
@@ -232,67 +221,19 @@ hello_world (synthetic posteriors)  1.0 s  (16 kHz, 1 ch)
     flagged /w/ in 'world'  0.64-0.68 s  score 0.31  heard as /v/
 ```
 
-JSON report (trimmed: `hello` and three phones omitted):
-
-```json
-{
-  "models": {"accent_checkpoint": "runs/demo/run/best.pt", "phoneme_model": "(synthetic posteriors)",
-             "g2p": "lexicon", "flag_threshold": 0.5},
-  "results": [{
-    "file": "hello_world (synthetic posteriors)", "duration": 1.02, "sample_rate": 16000,
-    "channels": 1, "error": null, "warnings": [],
-    "accent": {"label": "Tamil", "confidence": 0.7574,
-               "probabilities": {"Tamil": 0.7574, "Telugu": 0.2181, "Hindi": 0.0157, "Bengali": 0.0037,
-                                 "Kannada": 0.0025, "Marathi": 0.0015, "Malayalam": 0.0012},
-               "segments": 1, "agreement": 1.0, "verdict": "consistent", "temperature": 1.0},
-    "pronunciation": {
-      "transcript": "Hello world", "error": null, "unknown_phones": [],
-      "overall_score": 83.0, "num_phones": 8, "num_flagged": 1,
-      "words": [{
-        "word": "world", "start": 0.64, "end": 0.82, "score": 0.7557, "flagged": true,
-        "phones": [
-          {"phone": "w", "start": 0.64, "end": 0.68, "frames": 2, "lpp": -1.8667, "lpr": -1.6094,
-           "score": 0.309, "flagged": true, "heard_as": "v",
-           "rivals": {"v": -1.6094, "ʋ": 2.7081}, "zero_length": false}
-        ],
-        "unscored_phones": []
-      }],
-      "flagged": [{"word": "world", "phone": "w", "start": 0.64, "end": 0.68,
-                   "score": 0.309, "heard_as": "v"}],
-      "alignment": {"frames": 51, "frame_shift": 0.02, "phones_per_second": 7.84}
-    }
-  }]
-}
-```
-
-> This sample is produced by `docs/make_sample_report.py` using the real alignment and scoring code. The inputs are synthetic, so it runs offline: frame posteriors in which /w/ was said as /v/, and the `make demo` accent model, which is trained on synthetic tones. It shows the format, not real accuracy.
+See the [complete JSON report](docs/sample_report.json) for per-phone scores, timings and alternatives. The sample uses synthetic posteriors and a classifier trained on tones.
 
 ## Results
 
-### Accent detection (to be filled from `runs/<name>/metrics.json`)
+### Real-speech evaluation plan
 
-| Model | Test set | Accuracy | Macro-F1 | UAR | ECE |
-|---|---|---|---|---|---|
-| WavLM Base+ L6+L9, attentive-stats pooling, fine-tuned | speaker-disjoint (NISP + AccentDB + Svarah) | – | – | – | – |
-| same | Svarah held out (`data.test_sources=[Svarah]`) | – | – | – | – |
-| `mel_cnn` baseline (from scratch) | speaker-disjoint | – | – | – | – |
+| Question | Data and metrics |
+| --- | --- |
+| Can the classifier handle new speakers? | Use speaker-disjoint splits and report macro-F1, unweighted average recall and calibration error. |
+| Does the result transfer to a different corpus? | Hold out one source and compare against a mel-CNN baseline. |
+| Do GOP scores agree with listeners? | Compare utterance scores with human ratings. Measure phone-level detection separately using labeled substitutions. |
 
-### Ablations (template)
-
-| Change vs. default | Macro-F1 | UAR | Δ macro-F1 |
-|---|---|---|---|
-| `model.pooling=mean` (masked mean) | – | – | – |
-| `model.layers=[12]` (last layer only) | – | – | – |
-| `model.freeze_backbone=true` | – | – | – |
-| `train.loss=focal` | – | – | – |
-| `augment.enabled=false` | – | – | – |
-
-### Pronunciation scoring (GOP)
-
-| Data | Pearson | Spearman | AUC-ROC | EER |
-|---|---|---|---|---|
-| utterance-level human scores (e.g. speechocean762) | – | – | n/a | n/a |
-| phone-level mispronunciation labels (e.g. L2-ARCTIC) | n/a | n/a | – | – |
+Keep the split fixed when changing pooling, encoder depth, loss or augmentation. Record each run’s settings and metrics alongside the model checkpoint.
 
 ### Measured engineering checks
 
