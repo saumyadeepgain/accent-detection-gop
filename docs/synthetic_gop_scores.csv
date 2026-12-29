@@ -1,0 +1,6 @@
+utt_id,status,gop_score,human_score
+f03,scored,80,4
+f04,scored,90,3
+f05,scored,50,3
+f06,failed,,2
+f07,scored,90,

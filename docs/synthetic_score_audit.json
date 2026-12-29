@@ -1,0 +1,39 @@
+{
+  "scope": "synthetic fixture",
+  "split": {
+    "utterances_per_split": {
+      "train": 1,
+      "val": 1,
+      "test": 5
+    },
+    "speaker_keys_per_split": {
+      "train": 1,
+      "val": 1,
+      "test": 4
+    },
+    "declared_single_source_holdout_checked": false,
+    "saved_speaker_key_disjoint": true,
+    "limitations": "Saved identifiers only; no audio duplicate or cross-corpus identity check."
+  },
+  "heldout_gop": {
+    "test_utterances": 5,
+    "scored": 4,
+    "failed": 1,
+    "human_ratings_available": 4,
+    "scored_missing_human_rating": 1,
+    "paired": 3,
+    "scoring_coverage": 0.8,
+    "paired_coverage": 0.6,
+    "paired_speaker_keys": 2,
+    "utterance_mae": 15.0,
+    "utterance_signed_error": 15.0,
+    "speaker_weighted_mae": 11.25,
+    "speaker_cluster_bootstrap_95pct_interval": null,
+    "human_scale": [
+      1.0,
+      5.0
+    ],
+    "limits": "Available paired scores only; failures and missing ratings may bias agreement. Linear human-scale conversion must be justified before applying these metrics."
+  },
+  "warning": "No identity, proficiency, diagnostic or accent-discrimination use."
+}
