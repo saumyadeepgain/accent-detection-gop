@@ -1,4 +1,5 @@
 """Synthetic-only audit checks; no speech or model dependencies."""
+
 import csv
 import io
 import json
@@ -8,7 +9,6 @@ from copy import deepcopy
 from pathlib import Path
 
 from src.evaluation_audit import main, read_rows, score_audit, split_audit
-
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -99,7 +99,9 @@ class AuditTests(unittest.TestCase):
         for i in range(10):
             uid = f"fixture-{i}"
             split.append({"utt_id": uid, "speaker": f"s{i}", "source": "", "split": "test"})
-            scores.append({"utt_id": uid, "status": "scored", "gop_score": "25", "human_score": "2"})
+            scores.append(
+                {"utt_id": uid, "status": "scored", "gop_score": "25", "human_score": "2"}
+            )
         _, ids = split_audit(split)
         result = score_audit(scores, ids, 1, 5)
         self.assertEqual(result["speaker_cluster_bootstrap_95pct_interval"], [0, 0])
@@ -116,7 +118,13 @@ class AuditTests(unittest.TestCase):
             args = [
                 str(ROOT / "docs" / "synthetic_split_audit.csv"),
                 str(ROOT / "docs" / "synthetic_gop_scores.csv"),
-                "--human-min", "1", "--human-max", "5", "--synthetic", "--output", str(target),
+                "--human-min",
+                "1",
+                "--human-max",
+                "5",
+                "--synthetic",
+                "--output",
+                str(target),
             ]
             self.assertEqual(main(args), 0)
             self.assertEqual(json.loads(target.read_text())["scope"], "synthetic fixture")

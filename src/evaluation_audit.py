@@ -3,6 +3,7 @@
 Input rows contain local pseudonyms only. Outputs aggregate counts and scores,
 never source paths, utterance IDs, speaker IDs, labels or transcripts.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -111,8 +112,7 @@ def score_audit(
         human_norm = None
         if human:
             human_norm = 100 * (
-                (score_number(human, human_min, human_max) - human_min)
-                / (human_max - human_min)
+                (score_number(human, human_min, human_max) - human_min) / (human_max - human_min)
             )
             human_available += 1
         if status == "failed":
@@ -137,9 +137,7 @@ def score_audit(
     interval = None
     if len(means) >= 10:
         rng = random.Random(1729)
-        draws = sorted(
-            statistics.mean(rng.choices(means, k=len(means))) for _ in range(1000)
-        )
+        draws = sorted(statistics.mean(rng.choices(means, k=len(means))) for _ in range(1000))
         interval = [percentile(draws, 0.025), percentile(draws, 0.975)]
     return {
         "test_utterances": len(test_ids),
@@ -185,16 +183,21 @@ def main(argv: list[str] | None = None) -> int:
                 args.human_min,
                 args.human_max,
             )
-        output = json.dumps(
-            {
-                "scope": "synthetic fixture" if args.synthetic else "local supplied score audit",
-                "split": split,
-                "heldout_gop": metric,
-                "warning": "No identity, proficiency, diagnostic or accent-discrimination use.",
-            },
-            indent=2,
-            allow_nan=False,
-        ) + "\n"
+        output = (
+            json.dumps(
+                {
+                    "scope": "synthetic fixture"
+                    if args.synthetic
+                    else "local supplied score audit",
+                    "split": split,
+                    "heldout_gop": metric,
+                    "warning": "No identity, proficiency, diagnostic or accent-discrimination use.",
+                },
+                indent=2,
+                allow_nan=False,
+            )
+            + "\n"
+        )
         if args.output:
             with args.output.open("x", encoding="utf-8") as f:
                 f.write(output)
@@ -204,7 +207,8 @@ def main(argv: list[str] | None = None) -> int:
         # Do not leak local raw values, file paths or speaker identifiers in CLI logs.
         parser.exit(
             2,
-            "Audit failed: check CSV schema, split isolation, score coverage/scale and output path.\n",
+            "Audit failed: check CSV schema, split isolation, "
+            "score coverage/scale and output path.\n",
         )
     return 0
 
