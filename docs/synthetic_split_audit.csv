@@ -1,0 +1,8 @@
+utt_id,speaker,source,split
+f01,a,fixture,train
+f02,b,fixture,val
+f03,c,fixture,test
+f04,c,fixture,test
+f05,d,fixture,test
+f06,e,fixture,test
+f07,f,fixture,test

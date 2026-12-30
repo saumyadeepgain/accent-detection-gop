@@ -350,3 +350,11 @@ None of these is a mistake. The accent branch learns them from WavLM's middle la
 - **Attentive statistics pooling:** Okabe et al., Interspeech 2018, [arXiv:1803.10963](https://arxiv.org/abs/1803.10963); ECAPA-TDNN: Desplanques et al., Interspeech 2020, [arXiv:2005.07143](https://arxiv.org/abs/2005.07143)
 - **Training and calibration:** focal loss (Lin et al., 2017, [arXiv:1708.02002](https://arxiv.org/abs/1708.02002)), temperature scaling (Guo et al., 2017, [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)), SpecAugment (Park et al., 2019, [arXiv:1904.08779](https://arxiv.org/abs/1904.08779))
 - **Corpora:** NISP ([arXiv:2007.06021](https://arxiv.org/abs/2007.06021)), Svarah ([arXiv:2305.15760](https://arxiv.org/abs/2305.15760)), AccentDB (Ahamad et al., LREC 2020), speechocean762 ([arXiv:2104.01378](https://arxiv.org/abs/2104.01378)), L2-ARCTIC (Zhao et al., Interspeech 2018)
+
+## Offline evaluation integrity audit
+
+[Dependency-free audit](docs/EVALUATION_AUDIT.md) checks saved speaker-disjoint splits, explicit scoring failures and paired-rating coverage; reports utterance and equal-speaker agreement. The bundled fixture is invented and demonstrates only the audit logic, not real-speech accuracy, identity, proficiency or accent discrimination. Native model inference and full pipeline tests remain unrun in this refinement.
+
+## Offline visual evaluation evidence
+
+[Open the static evidence companion](docs/evaluation-evidence.html) locally in a browser. It shows only the existing synthetic audit counts, coverage and paired-score agreement. It is not an inference tool or real-speech evaluation. No audio, checkpoint or user information is needed.

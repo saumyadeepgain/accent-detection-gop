@@ -1,0 +1,17 @@
+test_bad_values (test_evaluation_audit.AuditTests.test_bad_values) ... ok
+test_bootstrap_repeatability (test_evaluation_audit.AuditTests.test_bootstrap_repeatability) ... ok
+test_cli_output_safe_and_no_overwrite (test_evaluation_audit.AuditTests.test_cli_output_safe_and_no_overwrite) ... Audit failed: check CSV schema, split isolation, score coverage/scale and output path.
+ok
+test_duplicate_headers_and_missing_values (test_evaluation_audit.AuditTests.test_duplicate_headers_and_missing_values) ... ok
+test_duplicate_ids (test_evaluation_audit.AuditTests.test_duplicate_ids) ... ok
+test_fixture (test_evaluation_audit.AuditTests.test_fixture) ... ok
+test_no_pairs (test_evaluation_audit.AuditTests.test_no_pairs) ... ok
+test_scores_only_complete_test (test_evaluation_audit.AuditTests.test_scores_only_complete_test) ... ok
+test_source_holdout (test_evaluation_audit.AuditTests.test_source_holdout) ... ok
+test_speaker_leakage (test_evaluation_audit.AuditTests.test_speaker_leakage) ... ok
+test_split_coverage (test_evaluation_audit.AuditTests.test_split_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.022s
+
+OK
