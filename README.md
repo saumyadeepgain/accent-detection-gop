@@ -354,3 +354,7 @@ None of these is a mistake. The accent branch learns them from WavLM's middle la
 ## Offline evaluation integrity audit
 
 [Dependency-free audit](docs/EVALUATION_AUDIT.md) checks saved speaker-disjoint splits, explicit scoring failures and paired-rating coverage; reports utterance and equal-speaker agreement. The bundled fixture is invented and demonstrates only the audit logic, not real-speech accuracy, identity, proficiency or accent discrimination. Native model inference and full pipeline tests remain unrun in this refinement.
+
+## Offline visual evaluation evidence
+
+[Open the static evidence companion](docs/evaluation-evidence.html) locally in a browser. It shows only the existing synthetic audit counts, coverage and paired-score agreement. It is not an inference tool or real-speech evaluation. No audio, checkpoint or user information is needed.
