@@ -1,6 +1,8 @@
 # Indian English accent classification and pronunciation scoring
 
-[**Explore the real-audio pilot**](https://saumyadeep-gain.onrender.com/models/speech.html) · [Training and evaluation notes](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studies/models)
+[**Explore the real-audio pilot**](https://saumyadeep-gain.onrender.com/models/speech.html) · [Training and evaluation notes](https://github.com/saumyadeepgain/feature-prioritization-engine/blob/main/studies/validation.md)
+
+An additional acoustic classifier covers six native-language groups in the Speech Accent Archive. Of 312 recordings, 192 were used for fitting, 48 for validation and 72 for testing. Accuracy was 27.78% and macro F1 was 0.279. The six-group task is distinct from the India-specific pilot. These categories describe recordings and cannot establish individual proficiency.
 
 The WavLM pilot covered two archive labels and classified 2 of 8 held-out speakers correctly, below the 4 of 8 constant baseline. A separate pronunciation check on 33 adult SpeechOcean762 recordings gave a Pearson correlation of 0.539 with human totals. Both studies are small. The seven-label model remains unevaluated on representative data.
 
