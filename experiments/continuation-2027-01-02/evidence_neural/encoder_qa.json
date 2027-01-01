@@ -1,0 +1,15 @@
+{
+  "matching_split_and_order_all_530": true,
+  "frozen_encoder_sha256": "3bb273a6ace99408b50cfc81afdbb7ef2de02da2eab0234e18db608ce692fe51",
+  "encoder_revision": "4c66d4806a428f2e922ccfa1a962776e232d487b",
+  "layers": [
+    6,
+    9
+  ],
+  "two_windows_seconds": 2.5,
+  "dimensions_per_layer": 1536,
+  "torch": "2.7.1+cpu",
+  "transformers": "4.52.4",
+  "all_neural_features_finite": true,
+  "raw_feature_release": false
+}

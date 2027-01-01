@@ -1,0 +1,52 @@
+{
+  "source_archive": "The Speech Accent Archive, George Mason University",
+  "archive_license_source": "https://accent.gmu.edu/about/",
+  "archive_access_source": "https://accent.gmu.edu/download/",
+  "license": "CC BY-NC-SA 4.0",
+  "study_scope": "private noncommercial academic analysis; no raw audio, individual outputs, data features or weights distributed",
+  "pinned_dataset_revision": "9e817a43be13d8a78f14880f5927d5b6270b11a4",
+  "shards": [
+    {
+      "sha256": "ad839ed26a85ca2835877cd21df98f3abdab8ea0b537fde6529dc9078a85b7d0",
+      "bytes": 333360323,
+      "source": "https://huggingface.co/datasets/utkarsh-mujumdar/speech_accent_archive_dataset/resolve/9e817a43be13d8a78f14880f5927d5b6270b11a4/data/train-00000-of-00003.parquet"
+    },
+    {
+      "sha256": "0b211237e599274e5bdea9ba92ed321f48257c578956996ed10d8558328abf64",
+      "bytes": 300557962,
+      "source": "https://huggingface.co/datasets/utkarsh-mujumdar/speech_accent_archive_dataset/resolve/9e817a43be13d8a78f14880f5927d5b6270b11a4/data/train-00001-of-00003.parquet"
+    },
+    {
+      "sha256": "13c1681ec173daedc2bd14db9e5bfdeca3463d04379aa52b0831d97280a4e655",
+      "bytes": 300011090,
+      "source": "https://huggingface.co/datasets/utkarsh-mujumdar/speech_accent_archive_dataset/resolve/9e817a43be13d8a78f14880f5927d5b6270b11a4/data/train-00002-of-00003.parquet"
+    }
+  ],
+  "libraries": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "pyarrow": "25.0.1",
+    "soundfile": "0.13.1"
+  },
+  "entry_count": 2138,
+  "selected_unique_recordings": 530,
+  "source_group_counts": [
+    579,
+    162,
+    102,
+    65,
+    63,
+    52
+  ],
+  "source_groups": [
+    "English",
+    "Spanish",
+    "Arabic",
+    "Mandarin",
+    "French",
+    "Korean"
+  ],
+  "split_seed": 42
+}

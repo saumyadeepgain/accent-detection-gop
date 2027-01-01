@@ -21,9 +21,9 @@ python extract_local.py private private/features.npz
 python -m unittest discover -s tests -v
 python train_local.py private/features.npz evidence private
 ```
-4. For optional pinned WavLM Base Plus experiment, use [model revision](https://huggingface.co/microsoft/wavlm-base-plus/tree/4c66d4806a428f2e922ccfa1a962776e232d487b) and install a CPU PyTorch 2.7.1 wheel from official index, then Transformers 4.52.4. Download config.json and pytorch_model.bin into private/wavlm. Its expected digest is checked before any model load. Use only local files; no cloud inference:
+4. For optional pinned WavLM Base Plus experiment, use [model revision](https://huggingface.co/microsoft/wavlm-base-plus/tree/4c66d4806a428f2e922ccfa1a962776e232d487b) and install a CPU PyTorch 2.7.1 wheel from official index, then Transformers 4.52.4. Download config.json and pytorch_model.bin into private/wavlm. Its expected digest is checked before any model load. The optional checkpoint preserves private intermediate feature rows atomically every 25 entries so later runs can resume; it must remain private. Use only local files; no cloud inference:
 ```bash
-python extract_wavlm.py private private/wavlm_features.npz --threads 2
+python extract_wavlm.py private private/wavlm_features.npz --threads 2 --checkpoint private/wavlm_partial.npz
 python train_local.py private/features.npz evidence private --encoder-cache private/wavlm_features.npz
 ```
 5. Run private inference only on audio you may process:
@@ -35,4 +35,7 @@ The checkpoint is Python joblib. Never load an untrusted external joblib file; t
 ## Evidence
 protocol.md documents the fixed selection before any new validation or test outcome was seen. Aggregate metrics and validation grid are written to evidence/; no per-record prediction or identity is exported. The test suite uses synthetic waveform **only** for engineering assertions. Training and evaluation above use real authorized archive files. File hashes establish exact source provenance, not fairness or external validity.
 
-See the companion evidence page for the measured run, uncertainty and known limitations.
+See the companion evidence page for the measured run, uncertainty and known limitations. The acoustic validation-selected ensemble reached 37/72 (51.39%) against an exactly reproduced 20/72 (27.78%) baseline on the reused six-label benchmark, macro-F1 .508 versus .279. The separately reserved five-label coverage stress set yielded 17/40 (42.50%); Korean had no extra entries. These are small, corpus-specific experiments and not deployment evidence.
+
+### Completed frozen-neural extension
+The pinned WavLM Base Plus encoder completed all 530 rows. A second predeclared selection run (331 candidates; 48 validation rows only) selected the expanded-train WavLM layer-6 pooled ridge model (alpha 1000, validation 36/48). On the same reused 72-record six-label benchmark it scored **52/72 (72.22%)**, macro-F1 **.70679**, versus the exactly reproduced 20/72 (27.78%) baseline. The second predeclared evaluation of the same separately reserved five-covered-group stress cohort reached **26/40 (65.00%)**, macro-F1 .64551. The stress cohort had already been evaluated in the acoustic fallback, so it is not a new blind test. Both selection grids were locked beforehand; no holdout-based tuning. The results remain corpus-specific, private noncommercial academic research, not personal or external-corpus validation.

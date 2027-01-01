@@ -1,0 +1,1 @@
+Trusted-local neural checkpoint restored identical benchmark predictions. CPU inference CLI on synthetic authorized engineering waveform returned six finite uncalibrated scores; not speech accuracy evidence.

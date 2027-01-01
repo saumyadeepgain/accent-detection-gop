@@ -1,0 +1,29 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "overflow": false,
+    "tableCount": 3,
+    "tableKeyboardFocus": true,
+    "pageErrors": 0,
+    "remoteRequests": 0
+  },
+  {
+    "width": 768,
+    "height": 900,
+    "overflow": false,
+    "tableCount": 3,
+    "tableKeyboardFocus": true,
+    "pageErrors": 0,
+    "remoteRequests": 0
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "overflow": false,
+    "tableCount": 3,
+    "tableKeyboardFocus": true,
+    "pageErrors": 0,
+    "remoteRequests": 0
+  }
+]

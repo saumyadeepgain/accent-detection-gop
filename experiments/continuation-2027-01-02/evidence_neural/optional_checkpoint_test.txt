@@ -1,0 +1,6 @@
+test_atomic_partial_preserves_metadata (test_wavlm_checkpoint.ResumeEvidence.test_atomic_partial_preserves_metadata) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+OK
