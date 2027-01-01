@@ -1,5 +1,9 @@
 # Indian English accent classification and pronunciation scoring
 
+[**Explore the real-audio pilot**](https://saumyadeep-gain.onrender.com/models/speech.html) · [Training and evaluation notes](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studies/models)
+
+The WavLM pilot covered two archive labels and classified 2 of 8 held-out speakers correctly, below the 4 of 8 constant baseline. A separate pronunciation check on 33 adult SpeechOcean762 recordings gave a Pearson correlation of 0.539 with human totals. Both studies are small. The seven-label model remains unevaluated on representative data.
+
 [![CI](https://github.com/saumyadeepgain/accent-detection-gop/actions/workflows/ci.yml/badge.svg)](https://github.com/saumyadeepgain/accent-detection-gop/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
