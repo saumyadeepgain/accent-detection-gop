@@ -1,0 +1,9 @@
+# January 2 2027 · completed acoustic study
+Original exact baseline reproduced: accuracy 20/72 (27.78%), macro-F1 0.278625. Original six-group confusion matrix exactly matches the prior release.
+New validation-selected 3-view ensemble: 37/72 (51.39%), macro-F1 0.508209, an absolute +23.61 percentage-point result on the same reused test. Paired McNemar exact p=0.005988 (26 corrected, nine regressed). 95% Wilson intervals: original 18.76–39.05%; selected 40.07–62.57%.
+New separately reserved stress holdout: 17/40 (42.50%), macro-F1 0.437619; Wilson interval 28.51–57.80%. Stress pool covers five true groups only; Korean has no entries available outside original 52. Predictions still include all six class labels.
+Selected ensemble was three expanded-training estimators (temporal cepstral logistic C=.1; MFCC+mel+temporal ridge alpha 100; all five richer feature views logistic C=.1); 48 unchanged validation recordings selected from 211 predeclared candidates, 25/48 correct. All scoring/selection froze before use of the reused and fresh holdouts. Private model restore reproduced exact predictions.
+Population: 530 unique decoded archive entries, expanded train 370 (192 prior plus 178 added), validation 48, reused test 72, fresh stress 40. No leakage by file/rank or exact decoded waveform. File name is only proxy speaker ID; this is not verified speaker identity or cross-device/corpus separation.
+No external generalization, proficiency, origin, identity or individual-level applicability claimed. CC BY-NC-SA 4.0 source, private academic study only; no audio, per-record features or weights included.
+The separately predeclared WavLM extension is still running; this acoustic result is a verified independent fallback, not a neural-model result.
+QA: seven unit tests using synthetic waveform only for engineering checks; Chromium at 390, 768, 1440 px, no horizontal page overflow, all three tables keyboard-focusable, no JS errors or remote requests.

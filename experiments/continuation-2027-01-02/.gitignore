@@ -1,0 +1,8 @@
+private/
+*.joblib
+*.npz
+*.wav
+*.mp3
+*.parquet
+__pycache__/
+.venv/

@@ -1,0 +1,2370 @@
+{
+  "selected": 210,
+  "winner": {
+    "pool": "ensemble",
+    "view": [
+      "distinct views"
+    ],
+    "model": "uniform normalized score ensemble",
+    "parameter": [
+      161,
+      182,
+      206
+    ],
+    "macro_f1": 0.512452700378397,
+    "accuracy": 0.5208333333333334
+  },
+  "candidate_count": 211,
+  "validation_grid": [
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.2213345864661654,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.3627714333596687,
+      "accuracy": 0.375
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.3334267040149393,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.30655270655270656,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.33179824561403504,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.37187425577518457,
+      "accuracy": 0.375
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.2211873638344227,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.28184364654952887,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.3064640210151046,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.24265683147262096,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.31037581699346406,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.3287035461958063,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.3111428045638572,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.3131707946336429,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.28396782955606487,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.14609399315281668,
+      "accuracy": 0.14583333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.15945767195767196,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.18309644431935454,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.28571981424148607,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.19210487225193107,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.2412978146724277,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.1815934065934066,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.2793859649122807,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.29631180223285486,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.2911240992123345,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.2855291824332072,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.27266483516483514,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.22271432271432276,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.31870525988173043,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.26693175245806827,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.08926272529213704,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.11159127393647517,
+      "accuracy": 0.125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.18250805152979066,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.242762772654077,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.17956349206349206,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.11815650236702868,
+      "accuracy": 0.125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.1554999867693366,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.25200132684652804,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.18171915230738758,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.1664884135472371,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.25085589791472146,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.1624644785450412,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.15187908496732028,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.18106729871435756,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mel"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.19954051796157057,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.16951566951566951,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.20833333333333334,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.20770676691729326,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.16452798663324977,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.20558258391075726,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.22747432306255835,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.22777777777777777,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.19299450549450547,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.2333333333333333,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.2538480038480038,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.24874685227626403,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.23099816849816854,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.2587301587301587,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.22135076252723315,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "temporal"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.29558080808080806,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.2781339031339031,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.2477124183006536,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.26069004524886874,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.19969004637196855,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.22097763347763347,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.21894078144078144,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.2408029878618114,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.18272327511457945,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.19749585210111523,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.172605580693816,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.21785714285714286,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.26461988304093564,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.26861357453462714,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.19749585210111523,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "base",
+      "view": [
+        "prosody"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.172605580693816,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.2771943445570448,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.2802521008403361,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.24100508624502429,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.25783475783475784,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.27286874345697876,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.22790565501562943,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.22790565501562943,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.24278101929030724,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.25348727210182315,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.24649664061428767,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.2606735856735857,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.28118954432893056,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.26986738751444633,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.29365079365079366,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.24733468286099866,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.28093383224962176,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.3009766978807227,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.3244090060266531,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.25790902996785353,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.3567760942760943,
+      "accuracy": 0.375
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.30313569872393403,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.30313569872393403,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.2623888624275621,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.2792989417989418,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.2278613199665831,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.3099242805125158,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.3258188978777214,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.3412309368191721,
+      "accuracy": 0.3541666666666667
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.27827260458839403,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "base",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.1841269841269841,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.24754901960784315,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.28717619526443056,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.2826058201058201,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.38967698967698966,
+      "accuracy": 0.3958333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.3246247216835452,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.2656006847183318,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.2888730120928264,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.29116479925303457,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.3984416168626695,
+      "accuracy": 0.3958333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.3125536299449343,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.35330687830687824,
+      "accuracy": 0.3541666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.3330896686159844,
+      "accuracy": 0.3541666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.22407407407407406,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.3125799037563744,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.3137426900584795,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.2018065998329156,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.20300342359165888,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.21199813258636788,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.2476629650542694,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.2073934837092732,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.21993464052287584,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.21326233679174855,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.22002923976608188,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.23568605307735743,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.21340388007054675,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.2936507936507936,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.17469654528478054,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.15638091885231473,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.22522847522847525,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.15454545454545454,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.14963334832260664,
+      "accuracy": 0.14583333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.18621553884711775,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.2481074481074481,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.16047619047619047,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.18363636363636363,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.1863095238095238,
+      "accuracy": 0.1875
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.12715121136173768,
+      "accuracy": 0.125
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.2281986531986532,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.19442668371696506,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.15458937198067632,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.22180064891062334,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.2578296703296703,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.22794117647058823,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.2072516855125551,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mel"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.12962962962962962,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.2593253968253968,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.3130328005328005,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.41228422993128877,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.2916277622159975,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.39380904183535764,
+      "accuracy": 0.3958333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.3453282828282829,
+      "accuracy": 0.3541666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.3421296296296297,
+      "accuracy": 0.3541666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.21239050804268192,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.30396825396825394,
+      "accuracy": 0.3541666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.21275362318840577,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.3904995331465919,
+      "accuracy": 0.3958333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.45920060331825036,
+      "accuracy": 0.4583333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.4003316944493414,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.2545466229676756,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "temporal"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.21205578047683313,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.20973522895046656,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.20326132845482692,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.2214328155504626,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.23529711029711028,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.1722222222222222,
+      "accuracy": 0.20833333333333334
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.19017094017094016,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.1977124183006536,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.24727443609022556,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.20462184873949582,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.19017094017094016,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.22634863123993562,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.20667041936391783,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.20211883527100918,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.20364504776269485,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "prosody"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.18913951545530494,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.25577624989389697,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.28314479638009055,
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.4203660704047701,
+      "accuracy": 0.4375
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.41403596403596404,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.38105423987776926,
+      "accuracy": 0.375
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.36899026899026904,
+      "accuracy": 0.375
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.40651999073051703,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.21287995630100895,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.23535353535353534,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.29510927076144466,
+      "accuracy": 0.3541666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.39775641025641023,
+      "accuracy": 0.3958333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.3398458266879319,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.34847494553376906,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.2398268398268398,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "mfcc",
+        "mel",
+        "temporal"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.21469979296066252,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 1,
+      "macro_f1": 0.2954248366013072,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 10,
+      "macro_f1": 0.35159154570919277,
+      "accuracy": 0.375
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 100,
+      "macro_f1": 0.3964181286549708,
+      "accuracy": 0.3958333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "ridge",
+      "parameter": 1000,
+      "macro_f1": 0.3930555555555555,
+      "accuracy": 0.3958333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.01,
+      "macro_f1": 0.3511165577342048,
+      "accuracy": 0.375
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 0.1,
+      "macro_f1": 0.3203523514669025,
+      "accuracy": 0.3541666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "linear_svm",
+      "parameter": 1,
+      "macro_f1": 0.3209965415847769,
+      "accuracy": 0.3541666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 0.5,
+      "macro_f1": 0.20112781954887216,
+      "accuracy": 0.22916666666666666
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 2,
+      "macro_f1": 0.2292207792207792,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "rbf",
+      "parameter": 8,
+      "macro_f1": 0.2383728590250329,
+      "accuracy": 0.3125
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 0.01,
+      "macro_f1": 0.36460595934280143,
+      "accuracy": 0.375
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 0.1,
+      "macro_f1": 0.4019518816934351,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "logistic",
+      "parameter": 1,
+      "macro_f1": 0.3666264090177133,
+      "accuracy": 0.375
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "pca_rbf",
+      "parameter": 2,
+      "macro_f1": 0.25643274853801173,
+      "accuracy": 0.2708333333333333
+    },
+    {
+      "pool": "expanded",
+      "view": [
+        "legacy",
+        "mfcc",
+        "mel",
+        "temporal",
+        "prosody"
+      ],
+      "model": "pca_rbf",
+      "parameter": 8,
+      "macro_f1": 0.22205134047239308,
+      "accuracy": 0.25
+    },
+    {
+      "pool": "ensemble",
+      "view": [
+        "distinct views"
+      ],
+      "model": "uniform normalized score ensemble",
+      "parameter": [
+        161,
+        182,
+        206
+      ],
+      "macro_f1": 0.512452700378397,
+      "accuracy": 0.5208333333333334
+    }
+  ],
+  "baseline_validation_alpha": 10,
+  "baseline_validation_accuracy": 0.375,
+  "audit": {
+    "archive_entries_unique_proxy": true,
+    "same_fixed_counts": true,
+    "fresh_support": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      0
+    ],
+    "split_record_counts": {
+      "train_extra": [
+        64,
+        64,
+        42,
+        5,
+        3,
+        0
+      ],
+      "benchmark_test": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "validation": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "fresh_test": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        0
+      ],
+      "train_base": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ]
+    }
+  }
+}

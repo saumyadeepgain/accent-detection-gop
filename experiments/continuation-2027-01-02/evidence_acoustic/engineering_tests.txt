@@ -1,0 +1,12 @@
+test_features_shape_and_finite (test_pipeline.Checks.test_features_shape_and_finite) ... ok
+test_metrics_absent_label_is_explicit (test_pipeline.Checks.test_metrics_absent_label_is_explicit) ... ok
+test_normalized_scores_finite (test_pipeline.Checks.test_normalized_scores_finite) ... ok
+test_silence_and_nonfinite_fail (test_pipeline.Checks.test_silence_and_nonfinite_fail) ... ok
+test_split_deterministic_and_locked (test_pipeline.Checks.test_split_deterministic_and_locked) ... ok
+test_standardizer_training_only (test_pipeline.Checks.test_standardizer_training_only) ... ok
+test_val_order_and_ties (test_pipeline.Checks.test_val_order_and_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.072s
+
+OK
