@@ -74,6 +74,11 @@ jobs:
           pytest
           --cov=src --cov-report=term-missing --cov-report=xml
           --junitxml=pytest-report.xml
+      - name: Verify offline continuation engineering
+        working-directory: experiments/continuation-2027-01-02
+        run: |
+          pip install -r requirements.txt
+          python -m unittest discover -s tests -v
       - name: Upload test and coverage reports
         if: always()
         uses: actions/upload-artifact@v6
