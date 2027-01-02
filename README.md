@@ -2,7 +2,7 @@
 
 [**Explore the real-audio pilot**](https://saumyadeep-gain.onrender.com/models/speech.html) · [Training and evaluation notes](https://github.com/saumyadeepgain/feature-prioritization-engine/blob/main/studies/validation.md)
 
-An additional acoustic classifier covers six native-language groups in the Speech Accent Archive. Of 312 recordings, 192 were used for fitting, 48 for validation and 72 for testing. Accuracy was 27.78% and macro F1 was 0.279. The six-group task is distinct from the India-specific pilot. These categories describe recordings and cannot establish individual proficiency.
+The [expanded six-group archive study](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studies/round2) used 372 training, 48 validation and 72 test recordings. With frozen WavLM Base Plus layers 3, 6 and 9 and a class-balanced logistic classifier, **57/72 were correct (79.17%, macro F1 0.770)**. The acoustic baseline scored 20/72 and the earlier WavLM study scored 52/72 on the same reused benchmark. French-labelled recall was only 3/12. The archive categories are separate from the Indian English pilot. No speaker identity, origin or proficiency inference is supported.
 
 The WavLM pilot covered two archive labels and classified 2 of 8 held-out speakers correctly, below the 4 of 8 constant baseline. A separate pronunciation check on 33 adult SpeechOcean762 recordings gave a Pearson correlation of 0.539 with human totals. Both studies are small. The seven-label model remains unevaluated on representative data.
 
